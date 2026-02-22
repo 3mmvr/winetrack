@@ -1,0 +1,5 @@
+{
+  "name": "WineTrack",
+  "description": "Log and track German wine consumption with geotagged observations and regional production maps.",
+  "requestFramePermissions": ["camera", "geolocation"]
+}
