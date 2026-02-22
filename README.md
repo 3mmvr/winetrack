@@ -1,7 +1,7 @@
 # winetrack
 German wine production and consumption tracking consumer app.
 
-## Run Locally
+## Run Locally in device
 
 **Prerequisites:** Node.js
 
